@@ -1,0 +1,20 @@
+{
+    "patubig": {
+        "name": "Patubig",
+        "description": "Advanced irrigation, boosting crop yields. (+10 Food Production)",
+        "cost": { "gold": 200, "timber": 500 },
+        "effect": { "stat": "foodProduction", "value": 10 }
+    },
+    "pagpapanday": {
+        "name": "Pagpapanday",
+        "description": "Mastery of blacksmithing, improving tools and weapons. (+10 Gold Production)",
+        "cost": { "gold": 400, "iron": 300 },
+        "effect": { "stat": "goldProduction", "value": 10 }
+    },
+    "karakoa_hulma": {
+        "name": "Karakoa Hulma",
+        "description": "Advanced shipbuilding molds, allowing for a larger navy. (+10 Navy Size)",
+        "cost": { "timber": 800, "iron": 400 },
+        "effect": { "stat": "navySize", "value": 10 }
+    }
+}

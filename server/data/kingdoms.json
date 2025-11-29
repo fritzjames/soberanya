@@ -1,0 +1,32 @@
+[
+    {
+        "_id": "tondo",
+        "name": "Tondo",
+        "description": "A powerful kingdom that dominated trade in the Luzon archipelago. Known for its strategic location and strong naval presence.",
+        "bonuses": { "navySize": "+10%", "goldProduction": "+5%" }
+    },
+    {
+        "_id": "butuan",
+        "name": "Butuan",
+        "description": "A major gold mining and trading center in Mindanao. Its influence reached ancient civilizations like Srivijaya and Champa.",
+        "bonuses": { "goldProduction": "+15%", "economy": "+5%" }
+    },
+    {
+        "_id": "cebu",
+        "name": "Cebu",
+        "description": "A prosperous island kingdom in the Visayas, known for its rich agriculture and vibrant trade with neighboring islands and foreign merchants.",
+        "bonuses": { "foodProduction": "+10%", "trade": "+5%" }
+    },
+    {
+        "_id": "sulu",
+        "name": "Sulu",
+        "description": "A thalassocratic sultanate in the Sulu Archipelago, feared for its powerful navy and skilled maritime warriors.",
+        "bonuses": { "navySize": "+15%", "firepower": "+5%" }
+    },
+    {
+        "_id": "maguindanao",
+        "name": "Maguindanao",
+        "description": "A powerful sultanate in Mindanao, known for its strong military and resistance against foreign powers.",
+        "bonuses": { "armySize": "+10%", "firepower": "+5%" }
+    }
+]

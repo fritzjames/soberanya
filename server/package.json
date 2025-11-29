@@ -1,0 +1,23 @@
+{
+  "name": "empire-of-the-ancient-philippines",
+  "version": "1.0.0",
+  "description": "A Telegram-based MMO strategy game.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js",
+    "seed": "node seed.js",
+    "seed:territories": "node seed-territories.js",
+    "serve": "node server.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "mongoose": "^8.4.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.17.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.2"
+  }
+}

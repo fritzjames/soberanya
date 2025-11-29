@@ -1,0 +1,34 @@
+{
+    "palayan": {
+        "id": "palayan",
+        "name": "Palayan (Rice Paddies)",
+        "description": "Increases your hourly Food production.",
+        "levelField": "palayanLevel",
+        "effect": { "stat": "foodProduction", "baseValue": 15 },
+        "cost": { "base": { "food": 50, "timber": 100 }, "multiplier": 1.5 }
+    },
+    "mananabas": {
+        "id": "mananabas",
+        "name": "Tanggapan ng Mananabas (Lumber Mill)",
+        "description": "Increases your hourly Timber production.",
+        "levelField": "mananabasLevel",
+        "effect": { "stat": "timberProduction", "baseValue": 15 },
+        "cost": { "base": { "food": 100, "timber": 50 }, "multiplier": 1.5 }
+    },
+    "minahan": {
+        "id": "minahan",
+        "name": "Minahan (Mine)",
+        "description": "Increases your hourly Gold production.",
+        "levelField": "minahanLevel",
+        "effect": { "stat": "goldProduction", "baseValue": 10 },
+        "cost": { "base": { "timber": 200, "iron": 50 }, "multiplier": 1.6 }
+    },
+    "pandehan": {
+        "id": "pandehan",
+        "name": "Pandehan (Smithy)",
+        "description": "Increases your hourly Iron production.",
+        "levelField": "pandehanLevel",
+        "effect": { "stat": "ironProduction", "baseValue": 8 },
+        "cost": { "base": { "timber": 250, "gold": 100 }, "multiplier": 1.7 }
+    }
+}

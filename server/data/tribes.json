@@ -1,0 +1,45 @@
+[
+    {
+        "id": "tagbanwa",
+        "name": "Tagbanwa Tribe",
+        "description": "A peaceful tribe that values trade and cooperation. They are skilled in farming and crafting.",
+        "personality": "peaceful",
+        "initial_relations": 20,
+        "trade_offer": { "food": 500, "timber": 300, "cost_gold": 100 },
+        "military_strength": { "attack": 100, "defense": 100 }
+    },
+    {
+        "id": "ifugao",
+        "name": "Ifugao Headhunters",
+        "description": "A proud and self-sufficient tribe, known for their incredible rice terraces. They are wary of outsiders but can be convinced to trade.",
+        "personality": "neutral",
+        "initial_relations": 0,
+        "trade_offer": { "gold": 200, "iron": 100, "cost_food": 500 },
+        "military_strength": { "attack": 300, "defense": 200 }
+    },
+    {
+        "id": "maguindanao",
+        "name": "Maguindanao Raiders",
+        "description": "A powerful and aggressive tribe with a strong martial tradition. They are quick to attack anyone they perceive as a threat.",
+        "personality": "warlike",
+        "initial_relations": -20,
+        "military_strength": { "attack": 800, "defense": 400 }
+    },
+    {
+        "id": "ati",
+        "name": "Ati People",
+        "description": "A semi-nomadic tribe with a deep connection to the land. They are masters of jungle survival and herbal medicine.",
+        "personality": "peaceful",
+        "initial_relations": 10,
+        "trade_offer": { "special_item": "Herbal_Remedies", "cost_gold": 200 },
+        "military_strength": { "attack": 50, "defense": 150 }
+    },
+    {
+        "id": "ilongot",
+        "name": "Ilongot Headhunters",
+        "description": "A fierce and territorial tribe from the mountains of Luzon. They are known for their headhunting raids.",
+        "personality": "warlike",
+        "initial_relations": -50,
+        "military_strength": { "attack": 600, "defense": 300 }
+    }
+]

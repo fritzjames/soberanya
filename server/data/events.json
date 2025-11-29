@@ -1,0 +1,20 @@
+[
+    {
+        "year": 1000,
+        "name": "The Rise of the Kingdom of Tondo",
+        "description": "The Kingdom of Tondo, a major trading hub, rises to prominence in the region.",
+        "effect": {
+            "type": "trade_bonus",
+            "bonus": 0.1 
+        }
+    },
+    {
+        "year": 1200,
+        "name": "Arrival of Islam",
+        "description": "Islam is introduced to the southern Philippines, leading to the rise of Sultanates.",
+        "effect": {
+            "type": "religion_change",
+            "region": "south"
+        }
+    }
+]

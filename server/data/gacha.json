@@ -1,0 +1,26 @@
+{
+    "maginoo": {
+        "name": "Maginoo",
+        "rarity": "Legendary",
+        "probability": 0.01,
+        "attack_bonus_percent": 100
+    },
+    "maharlika": {
+        "name": "Maharlika",
+        "rarity": "Epic",
+        "probability": 0.1,
+        "attack_bonus_percent": 50
+    },
+    "timawa": {
+        "name": "Timawa",
+        "rarity": "Rare",
+        "probability": 0.3,
+        "attack_bonus_percent": 25
+    },
+    "alipin": {
+        "name": "Alipin",
+        "rarity": "Common",
+        "probability": 0.59,
+        "attack_bonus_percent": 10
+    }
+}

@@ -1,0 +1,68 @@
+[
+    {
+        "id": "spratly_islands",
+        "name": "Spratly Islands",
+        "description": "A collection of sparsely populated islands, rich in fish and strategic value.",
+        "defensePower": 500,
+        "type": "maritime",
+        "resources": { "foodProduction": 15 },
+        "reward": { "gold": 1000, "food": 2000 }
+    },
+    {
+        "id": "northern_formosa",
+        "name": "Northern Formosa",
+        "description": "The northern coast of a large island, inhabited by hardy seafaring people.",
+        "defensePower": 1200,
+        "type": "coastal",
+        "resources": { "goldProduction": 20 },
+        "reward": { "gold": 3000, "timber": 1000 }
+    },
+    {
+        "id": "siam_coast",
+        "name": "Siamese Coast",
+        "description": "A coastal trading hub belonging to the burgeoning Siamese kingdom.",
+        "defensePower": 2500,
+        "type": "coastal",
+        "resources": { "goldProduction": 30 },
+        "reward": { "gold": 5000, "iron": 500 }
+    },
+    {
+        "id": "khmer_outpost",
+        "name": "Khmer Outpost",
+        "description": "A fortified river outpost of the mighty Khmer Empire, rich in cultural treasures.",
+        "defensePower": 4000,
+        "type": "plains",
+        "resources": {},
+        "reward": { "gold": 7000 }
+    },
+    {
+        "id": "tarlac_plains",
+        "name": "Tarlac Plains",
+        "description": "Vast, fertile plains ideal for agriculture.",
+        "defensePower": 300,
+        "type": "farmland",
+        "resources": { "foodProduction": 25 },
+        "reward": { "food": 1500 },
+        "tribe": "tagbanwa"
+    },
+    {
+        "id": "benguet_mountains",
+        "name": "Benguet Mountains",
+        "description": "Towering mountains rich in gold and iron.",
+        "defensePower": 800,
+        "type": "mountains",
+        "resources": { "goldProduction": 20, "ironProduction": 15 },
+        "reward": { "gold": 2000, "iron": 800 },
+        "tribe": "ifugao"
+    },
+    {
+        "id": "mindanao_jungle",
+        "name": "Mindanao Jungle",
+        "description": "A dense, sprawling jungle teeming with valuable timber.",
+        "defensePower": 600,
+        "type": "jungle",
+        "resources": { "timberProduction": 30 },
+        "reward": { "timber": 2000 },
+        "tribe": "maguindanao"
+    }
+]
